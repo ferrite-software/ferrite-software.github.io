@@ -18,7 +18,7 @@
   {
     "id": "kws-launcher",
     "title": "KWS Launcher",
-    "status": "",
+    "status": "(cancelled)",
     "icon": "/images/programs/programs_kwsl.png",
     "description": "Custom windows close animation based on Roaring Knight's final attack from <a href='https://deltarune.com/' target='_blank'>Deltarune</a>.",
     "version": "0.7",
