@@ -1,0 +1,110 @@
+[
+  {
+    "id": "painter",
+    "title": "Painter",
+    "status": "",
+    "icon": "/images/games/games_painter.png",
+    "description": "The game was made in 3 days for <a href='https://itch.io/jam/maxters-jam-2026' target='_blank'>Maxter's Game JAM 2026</a><br/>Complete levels by drawing paths with a brush.<br/>Use different colors to navigate through different sections. Enjoy drawing!",
+    "version": "1.0",
+    "links": [
+      {
+        "text": "Download",
+        "platform": "(Windows)",
+        "url": "https://ingvarplay1003.itch.io/painter",
+        "class": "btn-blue"
+      }
+    ]
+  },
+  {
+    "id": "the-dungeon",
+    "title": "The Dungeon",
+    "status": "",
+    "icon": "/images/games/games_tdicon.png",
+    "description": "A small roguelike in which you walk through a dungeon, collect items from chests, kill enemies and fight bosses.",
+    "version": "0.3.6",
+    "links": [
+      {
+        "text": "Download",
+        "platform": "(Windows)",
+        "url": "https://ingvarplay1003.itch.io/the-dungeon",
+        "class": "btn-blue"
+      }
+    ]
+  },
+  {
+    "id": "the-furniture-factory",
+    "title": "The Furniture Factory",
+    "status": "",
+    "icon": "/images/games/games_tfficon.png",
+    "description": "You work at a furniture factory, producing wooden furniture to fulfill orders. Grow production, complete tasks, and achieve your goals!<br/>Game was made on <a href='https://itch.io/jam/maxters-jam-2025' target='_blank'>Maxter's Game JAM 2025</a>",
+    "version": "1.1",
+    "links": [
+      {
+        "text": "Download",
+        "platform": "(Windows)",
+        "url": "https://ingvarplay1003.itch.io/the-furniture-factory",
+        "class": "btn-blue"
+      }
+    ]
+  },
+  {
+    "id": "kerfur",
+    "title": "Kerfur",
+    "status": "",
+    "icon": "/images/games/games_kericon.png",
+    "description": "Kerfur from Voices of the Void is on your monitor!<br/>You can pat it, turn it on/off, and even change its color.",
+    "version": "1.1",
+    "links": [
+      {
+        "text": "Download",
+        "platform": "(Windows)",
+        "url": "https://ingvarplay1003.itch.io/kerfur",
+        "class": "btn-blue"
+      }
+    ]
+  },
+  {
+    "id": "clickdustry",
+    "title": "Clickdustry",
+    "status": "(canceled)",
+    "icon": "/images/games/games_clickdustry.png",
+    "description": "A small fan game based on Mindustry.<br/>It was created primarily to test the new engine.",
+    "version": "b11",
+    "links": [
+      {
+        "text": "Download (ENG)",
+        "platform": "(Windows)",
+        "url": "https://drive.google.com/file/d/1nluXz7M6kdTbehNmt7H8pZlERLKoE8mE/view?usp=sharing",
+        "class": "btn-blue"
+      },
+      {
+        "text": "Download (РУС)",
+        "platform": "(Windows)",
+        "url": "https://drive.google.com/file/d/1-7LOIQxSd_33vqTsDyDQpDddv4bFqeWK/view",
+        "class": "btn-blue"
+      }
+    ]
+  },
+  {
+    "id": "fnwp-plus",
+    "title": "Five Nights with Pillow Plus",
+    "status": "",
+    "icon": "/images/games/games_fnwpplus.png",
+    "description": "A complete remake of the old FNwP Demo.<br/>Our first game released on Android.",
+    "version": "1.0",
+    "links": [
+      {
+        "text": "Download",
+        "platform": "(Windows)",
+        "url": "https://drive.google.com/file/d/1xP0Fig783TCzKOJ29E4rBIfWgpYA3Emj/view",
+        "class": "btn-blue"
+      },
+      {
+        "text": "Download",
+        "platform": "(Android)",
+        "url": "https://drive.google.com/file/d/1Q8M6cNGBF2HJ7EkAnln9UhxWUfVXYeIu/view",
+        "class": "btn-green"
+      }
+    ]
+  }
+]

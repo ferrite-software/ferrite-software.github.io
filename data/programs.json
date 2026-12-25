@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ferrite-module-visualizer",
+    "title": "Ferrite Module Visualizer",
+    "status": "",
+    "icon": "/images/programs/programs_fmv.png",
+    "description": "Simple Tracker Modules Visualizer.<br/>Works with .xm, .it, .mod, .s3m, .wsf and .wtf module formats",
+    "version": "1.0",
+    "links": [
+      {
+        "text": "Download",
+        "platform": "(Windows)",
+        "url": "https://ingvarplay1003.itch.io/fmv",
+        "class": "btn-blue"
+      }
+    ]
+  },
+  {
+    "id": "kws-launcher",
+    "title": "KWS Launcher",
+    "status": "",
+    "icon": "/images/programs/programs_kwsl.png",
+    "description": "Custom windows close animation based on Roaring Knight's final attack from <a href='https://deltarune.com/' target='_blank'>Deltarune</a>.",
+    "version": "0.7",
+    "links": [
+      {
+        "text": "Download",
+        "platform": "(Windows)",
+        "url": "https://ingvarplay1003.itch.io/kwsl",
+        "class": "btn-blue"
+      }
+    ]
+  },
+  {
+    "id": "ferrite-media-player",
+    "title": "Ferrite Media Player",
+    "status": "",
+    "icon": "/images/programs/programs_ferritemediaplayer.png",
+    "description": "Simple Media player for low-end computers. (an update is planned)<br/>(Not working on some computers. Update 2.0 planned)",
+    "version": "1.1.1",
+    "links": [
+      {
+        "text": "Download",
+        "platform": "(Windows)",
+        "url": "https://drive.usercontent.google.com/u/0/uc?id=1-25Jn2KBN05ijnbd3T3RNimnTzDiGRuQ&export=download",
+        "class": "btn-blue"
+      }
+    ]
+  },
+  {
+    "id": "ferrite-webbrowser",
+    "title": "Ferrite WebBrowser",
+    "status": "",
+    "icon": "/images/programs/programs_ferritebrowser.png",
+    "description": "A simple browser for low-end computers.<br/>Built on the Internet Explorer core. (currently outdated)",
+    "version": "0.4.8",
+    "links": [
+      {
+        "text": "Download",
+        "platform": "(Windows)",
+        "url": "https://drive.usercontent.google.com/u/0/uc?id=18HGUIEiaFnejEyeveSOoPLxwuI4vBFh0&export=download",
+        "class": "btn-blue"
+      }
+    ]
+  },
+  {
+    "id": "ferrite-image-viewer",
+    "title": "Ferrite Image Viewer",
+    "status": "",
+    "icon": "/images/programs/programs_ferriteimageviewer.png",
+    "description": "Image viewing tool for low-end computers.<br/>(currently outdated)",
+    "version": "1.0",
+    "links": [
+      {
+        "text": "Download",
+        "platform": "(Windows)",
+        "url": "https://drive.usercontent.google.com/u/0/uc?id=1Dumc9PJ-WJWqzwI0l6tZWJ6hPxkI6J9y&export=download",
+        "class": "btn-blue"
+      }
+    ]
+  }
+]

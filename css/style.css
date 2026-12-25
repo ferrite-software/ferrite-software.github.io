@@ -1,0 +1,405 @@
+@supports not selector(::-webkit-scrollbar) {
+    html {
+        scrollbar-color: #505050 #101010;
+        scrollbar-width: auto;
+    }
+}
+
+::-webkit-scrollbar {
+    width: 16px;
+    height: 16px;
+}
+
+::-webkit-scrollbar-track {
+    background: linear-gradient(
+        to right,
+        #101010,
+        #080808 50%,
+        #202020
+    );
+
+    border: 2px solid #202020;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        to right,
+        #454545,
+        #777777 20%,
+        #505050 49%,
+        #303030 50%,
+        #181818
+    );
+
+    border: 2px solid #303030;
+    border-radius: 0;
+
+    box-shadow: inset 1px 0 2px #999999;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(
+        to right,
+        #606060,
+        #999999 20%,
+        #666666 49%,
+        #404040 50%,
+        #252525
+    );
+}
+
+::-webkit-scrollbar-thumb:active {
+    background: linear-gradient(
+        to right,
+        #303030,
+        #555555 49%,
+        #202020 50%,
+        #101010
+    );
+}
+
+::-webkit-scrollbar-corner {
+    background: #101010;
+}
+
+html {
+    min-height: 100%;
+    background-color: #080808;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background: linear-gradient(to bottom, #404040, #080808);
+    background-color: #080808;
+    background-repeat: no-repeat;
+
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+#site-footer {
+    margin-top: auto;
+    padding-top: 40px;
+}
+
+a { color:#8000FF; }
+a:hover { color:#C009FE; }
+
+.section-container {
+    vertical-align: top; 
+    position:relative; 
+    display: block; 
+    width:100%; 
+    text-align: center;
+    margin-top: 10px; 
+}
+
+.header-container {
+    text-align: center;
+    width: 100%;
+}
+
+.logo-box {
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 99%;
+    margin: 6px auto 0 auto;
+    min-height: 200px;
+    background-color: #404040;
+    background: linear-gradient(to bottom, #404040, #1C1C1C 50%, #161616 50%, #101010);
+    border: 3px solid #404040;
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.59);
+    padding: 10px;
+    transition: width 0.25s ease, transform 0.25s ease;
+}
+
+.logo-link {
+    position: relative;
+    display: block;
+    width: 389px;
+    max-width: 100%;
+	transition: width 0.25s ease, transform 0.25s ease;
+}
+
+.header-logo {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: width 0.25s ease, transform 0.25s ease;
+}
+
+.header-logo-hat {
+    position: absolute;
+    z-index: 1;
+    width: 60%;
+    height: auto;
+    left: -12%;
+    top: -58%;
+    pointer-events: none;
+    user-select: none;
+	transition: width 0.25s ease, transform 0.25s ease;
+}
+
+.nav-bar {
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 99%;
+    margin: 0 auto;
+    min-height: 64px;
+    background-color: #8000FF;
+    background: linear-gradient(to bottom, #8000FF, #390072 50%, #2C0059 50%, #20003F);
+    border: 3px solid #400080;
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.59);
+    padding: 8px;
+    transition: all 0.25s ease;
+}
+
+.nav-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.nav-link {
+    text-decoration: none;
+    display: flex;
+    flex: 1 1 100px; 
+    max-width: 150px;
+    min-width: 105px;
+    transition: all 0.25s ease;
+}
+
+.nav-btn {
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%; 
+    height: 38px;
+    background: linear-gradient(to bottom, #BF1BF7, #550C6F 50%, #420956 50%, #2F063D);
+    border: 2px solid #9307C3;
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.58);
+    text-align: center;
+    color: #fff;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.2s ease, border-color 0.2s ease, height 0.25s ease, font-size 0.25s ease;
+}
+
+.nav-btn:hover {
+    background: linear-gradient(to bottom, #D062F6, #5D2C6E 50%, #482256 50%, #34183D);
+}
+
+.btn-disabled { 
+    background: linear-gradient(to bottom,#808080, #393939 50%, #2C2C2C 50%, #202020); 
+    border-color: #808080; 
+    cursor: not-allowed; 
+}
+
+
+.content-box {
+    box-sizing: border-box; 
+    vertical-align: top; 
+    position:relative; 
+    display: inline-block; 
+    width: 94%; 
+    max-width: 1150px; 
+    background-color:#404040; 
+    background: linear-gradient(to bottom,#404040, #1C1C1C 50%, #161616 50%, #101010); 
+    border: 3px solid #404040; 
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.58);
+    padding: 12px; 
+    text-align: left;
+    transition: all 0.25s ease;
+}
+
+.head-box, .info-box { text-align: center; }
+
+.title-main { font-size: 32px; font-weight:bold; color:#FFFFFF; text-shadow: 2px 2px 2px #000000; margin: 0; transition: font-size 0.25s ease; }
+.subtitle { font-size: 18px; color:#FFFFFF; text-shadow: 2px 2px 2px #000000; line-height: 1.3; margin: 8px 0 0 0; transition: font-size 0.25s ease; }
+.game-title { font-size: 28px; font-weight:bold; color:#FFFFFF; text-shadow: 2px 2px 2px #000000; margin: 0 0 6px 0; transition: font-size 0.25s ease; }
+.game-desc { font-size: 18px; color:#FFFFFF; text-shadow: 2px 2px 2px #000000; margin: 0; line-height: 1.3; transition: font-size 0.25s ease; }
+.status-tag { color: #AFAFAF; font-weight: normal; font-size: 24px; transition: font-size 0.25s ease; }
+
+.game-layout { display: flex; gap: 14px; align-items: flex-start; }
+.game-icon {
+    box-sizing: border-box; 
+    width: 110px; 
+    height: 110px;
+    background: linear-gradient(to bottom,#808080, #393939 50%, #2C2C2C 50%, #202020); 
+    border: 3px solid #202020; 
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.58);
+    flex-shrink: 0;
+    transition: width 0.25s ease, height 0.25s ease;
+}
+.game-details { flex: 1; min-width: 0; }
+
+.game-footer { 
+    display: flex; 
+    justify-content: flex-end; 
+    align-items: center; 
+    gap: 12px; 
+    margin-top: 10px; 
+    flex-wrap: wrap; 
+}
+.version-tag { color: #FFF; font-size: 15px; transition: font-size 0.25s ease; }
+.buttons-group { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+
+.download-btn {
+    box-sizing: border-box; 
+    width: 155px; 
+    min-height: 36px; 
+    height: auto;     
+    padding: 5px 4px; 
+    background: linear-gradient(to bottom,#BF1BF7, #550C6F 50%, #420956 50%, #2F063D); 
+    border: 2px solid #9307C3; 
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.58);
+    display: flex;    
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background 0.2s ease, border-color 0.2s ease, min-height 0.25s ease, padding 0.25s ease;
+}
+.download-btn:hover {
+    background: linear-gradient(to bottom,#D062F6, #5D2C6E 50%, #482256 50%, #34183D);
+    border-color:#9307C3;
+}
+.btn-cell { 
+    display: flex; 
+    flex-direction: row;
+    flex-wrap: wrap;       
+    justify-content: center; 
+    align-items: center; 
+    font-size: 14px;
+    width: 100%;
+    text-align: center;
+    gap: 2px 6px; 
+    transition: font-size 0.25s ease;
+}
+.btn-text { color: #FFFFFF; text-shadow: 2px 2px 2px #000000; white-space: nowrap; }
+.btn-platform { white-space: nowrap; }
+
+
+@media (max-width: 600px) {
+    .logo-box {
+        min-height: 120px;
+        padding: 6px;
+    }
+    .logo-link {
+        width: 230px;
+    }
+
+    .nav-bar {
+        min-height: auto;
+        padding: 6px;
+    }
+
+    .nav-link {
+        flex: 1 1 135px;
+        max-width: 100%;
+    }
+    .nav-btn {
+        height: 32px;
+        font-size: 13px;
+    }
+
+    .content-box {
+        width: 96%;
+        padding: 10px;
+    }
+    
+    .game-layout {
+        flex-direction: row; 
+        gap: 10px; 
+    }
+    .game-icon {
+        width: 76px; 
+        height: 76px;
+    }
+    
+    .title-main { font-size: 26px; }
+    .subtitle { font-size: 15px; }
+    .game-title { font-size: 20px; margin-bottom: 4px; }
+    .status-tag { font-size: 16px; }
+    .game-desc { font-size: 14px; line-height: 1.2; }
+    
+    .game-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        margin-top: 12px;
+    }
+    .version-tag {
+        text-align: left;
+        font-size: 13px;
+    }
+    .buttons-group {
+        width: 100%;
+        justify-content: center;
+        flex-direction: column; 
+    }
+    .download-btn {
+        width: 100%; 
+        max-width: 100%; 
+        min-height: 30px;
+        padding: 4px 2px;
+    }
+    .btn-cell {
+        font-size: 12px;
+    }
+}
+
+
+.info-box a { overflow-wrap: anywhere; }
+.warning-mark { color: #FF0000; }
+
+.btn-disabled:hover { background: linear-gradient(to bottom,#808080, #393939 50%, #2C2C2C 50%, #202020); }
+
+.channel-label { margin-top: 14px; }
+.channel-btn {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    width: 293px;
+    max-width: 100%;
+    padding: 5px;
+    margin-top: 8px;
+    background: linear-gradient(to bottom,#BF1BF7, #550C6F 50%, #420956 50%, #2F063D);
+    border: 2px solid #9307C3;
+    box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.58);
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+.channel-btn:hover { background: linear-gradient(to bottom,#D062F6, #5D2C6E 50%, #482256 50%, #34183D); }
+.channel-btn img { width: 64px; height: 64px; flex-shrink: 0; }
+.channel-btn span { flex: 1; font-size: 24px; color: #FFFFFF; text-shadow: 2px 2px 2px #000000; transition: font-size 0.25s ease; }
+
+.video-item { margin-top: 20px; }
+.video-title { font-size: 24px; font-weight: normal; color: #FFFFFF; text-shadow: 2px 2px 2px #000000; margin: 0 0 8px 0; transition: font-size 0.25s ease; }
+.video-link { display: block; max-width: 496px; margin: 0 auto; }
+.video-link img { box-sizing: border-box; display: block; width: 100%; height: auto; border: 3px solid #404040; box-shadow: 5px 5px 4px 0px rgba(0, 0, 0, 0.58); }
+.video-link img:hover { filter: brightness(80%); }
+
+@media (max-width: 600px) {
+    .channel-btn span { font-size: 18px; }
+    .video-title { font-size: 17px; }
+    .not-found { font-size: 40px; }
+}
