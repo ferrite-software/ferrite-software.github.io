@@ -4,8 +4,8 @@
     "title": "Ferrite Module Visualizer",
     "status": "",
     "icon": "/images/programs/programs_fmv.png",
-    "description": "Simple Tracker Modules Visualizer.<br/>Works with .xm, .it, .mod, .s3m, .wsf and .wtf module formats",
-    "version": "1.0",
+    "description": "Simple Tracker Modules Visualizer.<br/>Supports .XM, .IT, .MOD, and .S3M module formats.",
+    "version": "1.1",
     "links": [
       {
         "text": "Download",
