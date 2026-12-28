@@ -20,7 +20,7 @@
     "title": "The Dungeon",
     "status": "",
     "icon": "/images/games/games_tdicon.png",
-    "description": "A small roguelike in which you walk through a dungeon, collect items from chests, kill enemies and fight bosses.",
+    "description": "A small <i>roguelike?</i> in which you walk through a dungeon, collect items from chests, kill enemies and fight bosses.",
     "version": "0.3.6",
     "links": [
       {
